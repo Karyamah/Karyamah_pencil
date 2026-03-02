@@ -3,83 +3,72 @@
       xmlns:html="http://www.w3.org/1999/xhtml">
 
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-<title>TUGAS3</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <title>TUGAS3</title>
 
-<link rel="stylesheet" href="Resources/style.css" />
-<script type="application/javascript" src="Resources/script.js"></script>
-
+  <!-- Pastikan folder dan nama file sesuai -->
+  <link rel="stylesheet" href="Resources/style.css" />
+  <script type="application/javascript" src="Resources/script.js"></script>
 </head>
 
 <body>
+  <h1 id="documentTitle">TUGAS3</h1>
+  <p id="documentMetadata">
+    Exported at: Sun Mar 01 2026 20:17:02 GMT+0700 (Waktu Indonesia Barat)
+  </p>
 
-<h1 id="documentTitle">TUGAS3</h1>
-<p id="documentMetadata">
-Exported at: Sun Mar 01 2026 20:17:02 GMT+0700 (Waktu Indonesia Barat)
-</p>
+  <!-- LOGIN -->
+  <div class="Page" id="login_page">
+    <h2>LOGIN</h2>
+    <div class="ImageContainer">
+      <img src="pages/login.png" width="943" height="521" usemap="#map_login" alt="Login Page"/>
+    </div>
 
-<!-- LOGIN -->
-<div class="Page" id="login_page">
-<h2>LOGIN</h2>
-<div class="ImageContainer">
-<img src="pages/login.png" width="943" height="521" usemap="#map_login" />
-</div>
+    <map name="map_login">
+      <area shape="rect" coords="301,334,401,369" href="#registrasi_page" title="Go to page 'REGISTRASI'" />
+    </map>
+  </div>
 
-<map name="map_login">
-<area shape="rect"
-coords="301,334,401,369"
-href="#registrasi_page"
-title="Go to page 'REGISTRASI'" />
-</map>
-</div>
+  <!-- REGISTRASI -->
+  <div class="Page" id="registrasi_page">
+    <h2>REGISTRASI</h2>
+    <div class="ImageContainer">
+      <img src="pages/registrasi.png" width="673" height="518" usemap="#map_registrasi" alt="Registrasi Page"/>
+    </div>
 
+    <map name="map_registrasi">
+      <area shape="rect" coords="293,348,393,383" href="#produk_page" title="Go to page 'PRODUK'" />
+    </map>
+  </div>
 
-<!-- REGISTRASI -->
-<div class="Page" id="registrasi_page">
-<h2>REGISTRASI</h2>
-<div class="ImageContainer">
-<img src="pages/registrasi.png" width="673" height="518" usemap="#map_registrasi" />
-</div>
+  <!-- PRODUK -->
+  <div class="Page" id="produk_page">
+    <h2>PRODUK</h2>
+    <div class="ImageContainer">
+      <img src="pages/produk.png" width="673" height="518" usemap="#map_produk" alt="Produk Page"/>
+    </div>
 
-<map name="map_registrasi">
-<area shape="rect"
-coords="293,348,393,383"
-href="#produk_page"
-title="Go to page 'PRODUK'" />
-</map>
-</div>
+    <map name="map_produk">
+      <area shape="rect" coords="279,424,379,459" href="#pemesanan_page" />
+      <area shape="rect" coords="71,65,131,89" href="#registrasi_page" />
+      <area shape="rect" coords="491,386,591,407" href="#pemesanan_page" />
+      <area shape="rect" coords="101,386,201,407" href="#pemesanan_page" />
+      <area shape="rect" coords="491,227,585,248" href="#pemesanan_page" />
+      <area shape="rect" coords="104,237,197,258" href="#pemesanan_page" />
+    </map>
+  </div>
 
+  <!-- PEMESANAN -->
+  <div class="Page" id="pemesanan_page">
+    <h2>PEMESANAN</h2>
+    <div class="ImageContainer">
+      <img src="pages/pemesanan.png" width="673" height="518" usemap="#map_pemesanan" alt="Pemesanan Page"/>
+    </div>
 
-<!-- PRODUK -->
-<div class="Page" id="produk_page">
-<h2>PRODUK</h2>
-<div class="ImageContainer">
-<img src="pages/produk.png" width="673" height="518" usemap="#map_produk" />
-</div>
-
-<map name="map_produk">
-<area shape="rect" coords="279,424,379,459" href="#pemesanan_page" />
-<area shape="rect" coords="71,65,131,89" href="#registrasi_page" />
-<area shape="rect" coords="491,386,591,407" href="#pemesanan_page" />
-<area shape="rect" coords="101,386,201,407" href="#pemesanan_page" />
-<area shape="rect" coords="491,227,585,248" href="#pemesanan_page" />
-<area shape="rect" coords="104,237,197,258" href="#pemesanan_page" />
-</map>
-</div>
-
-
-<!-- PEMESANAN -->
-<div class="Page" id="pemesanan_page">
-<h2>PEMESANAN</h2>
-<div class="ImageContainer">
-<img src="pages/pemesanan.png" width="673" height="518" usemap="#map_pemesanan" />
-</div>
-
-<map name="map_pemesanan">
-<area shape="rect" coords="287,424,387,459" href="#registrasi_page" />
-<area shape="rect" coords="59,416,615,468" href="#login_page" />
-</map>
-</div>
-
+    <map name="map_pemesanan">
+      <area shape="rect" coords="287,424,387,459" href="#registrasi_page" />
+      <area shape="rect" coords="59,416,615,468" href="#login_page" />
+    </map>
+  </div>
 </body>
 </html>
